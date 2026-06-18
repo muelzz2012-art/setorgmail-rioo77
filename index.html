@@ -1,0 +1,285 @@
+index.html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard Storan</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Inter, Arial, sans-serif;
+}
+
+body{
+    background:#020d1f;
+    color:#fff;
+    min-height:100vh;
+    padding-bottom:90px;
+}
+
+.container{
+    width:100%;
+    max-width:480px;
+    margin:auto;
+    padding:20px;
+}
+
+.card{
+    background:#071a36;
+    border:1px solid rgba(70,120,255,.2);
+    border-radius:22px;
+    padding:20px;
+    margin-bottom:20px;
+    box-shadow:0 0 20px rgba(0,0,0,.2);
+}
+
+.card-title{
+    color:#5d8dff;
+    font-size:24px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.rule{
+    display:flex;
+    gap:15px;
+    margin-bottom:18px;
+}
+
+.rule-number{
+    min-width:42px;
+    height:42px;
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,.1);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:700;
+    color:#fff;
+}
+
+.rule-text{
+    color:#d8e4ff;
+    line-height:1.5;
+}
+
+.rule-text b{
+    color:#fff;
+}
+
+.link{
+    color:#4f8cff;
+    text-decoration:none;
+}
+
+.form-title{
+    font-size:28px;
+    font-weight:700;
+    margin-bottom:25px;
+}
+
+.form-group{
+    margin-bottom:18px;
+}
+
+label{
+    display:block;
+    margin-bottom:10px;
+    color:#d8e4ff;
+    font-weight:600;
+}
+
+.input{
+    width:100%;
+    height:58px;
+    border-radius:16px;
+    border:1px solid rgba(255,255,255,.08);
+    background:#08152b;
+    color:#fff;
+    padding:0 18px;
+    font-size:18px;
+    outline:none;
+}
+
+.input:focus{
+    border-color:#4f8cff;
+}
+
+.password-box{
+    position:relative;
+}
+
+.password-box .lock{
+    position:absolute;
+    right:18px;
+    top:18px;
+    opacity:.7;
+}
+
+.info{
+    color:#8ea2c7;
+    font-size:13px;
+    margin-top:8px;
+}
+
+.submit-btn{
+    width:100%;
+    height:60px;
+    border:none;
+    border-radius:18px;
+    background:#4d86ff;
+    color:white;
+    font-size:20px;
+    font-weight:700;
+    cursor:pointer;
+    margin-top:12px;
+    transition:.2s;
+}
+
+.submit-btn:hover{
+    background:#3d76f0;
+}
+
+.bottom-nav{
+    position:fixed;
+    bottom:0;
+    left:0;
+    right:0;
+    height:75px;
+    background:#041122;
+    border-top:1px solid rgba(255,255,255,.08);
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+}
+
+.nav-item{
+    text-align:center;
+    color:#8ea2c7;
+    font-size:13px;
+}
+
+.nav-item.active{
+    color:#4d86ff;
+}
+
+.icon{
+    display:block;
+    font-size:22px;
+    margin-bottom:5px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <div class="card-title">
+            🛡 Rules Storan Gmail Zero99
+        </div>
+
+        <div class="rule">
+            <div class="rule-number">1</div>
+            <div class="rule-text">
+                Email yang disetor wajib <b>fresh</b> (baru dibuat)
+                dan umur email minimal <b>18 tahun</b>.
+            </div>
+        </div>
+
+        <div class="rule">
+            <div class="rule-number">2</div>
+            <div class="rule-text">
+                Akun <b>tidak boleh</b> didaftarkan menggunakan
+                nomor HP atau terkait nomor HP.
+            </div>
+        </div>
+
+        <div class="rule">
+            <div class="rule-number">3</div>
+            <div class="rule-text">
+                Password wajib menggunakan:
+                <b>aass1122</b>
+            </div>
+        </div>
+
+        <div class="rule">
+            <div class="rule-number">4</div>
+            <div class="rule-text">
+                Sebelum storan, cek email di:
+                <br>
+                <a href="#" class="link">gmailchecklive.com</a>
+                <br><br>
+                Setorkan hanya jika status email
+                <b>LIVE / AKTIF</b>.
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="form-title">
+            ✉ Form Storan
+        </div>
+
+        <form>
+            <div class="form-group">
+                <label>Email Gmail</label>
+                <input
+                    type="email"
+                    class="input"
+                    placeholder="contoh@gmail.com">
+            </div>
+
+            <div class="form-group">
+                <label>Password</label>
+
+                <div class="password-box">
+                    <input
+                        type="text"
+                        class="input"
+                        value="aass1122"
+                        readonly>
+                    <span class="lock">🔒</span>
+                </div>
+
+                <div class="info">
+                    Password sudah diatur otomatis dan tidak dapat diubah.
+                </div>
+            </div>
+
+            <button class="submit-btn">
+                ✈ Kirim Storan
+            </button>
+        </form>
+    </div>
+
+</div>
+
+<div class="bottom-nav">
+    <div class="nav-item">
+        <span class="icon">▦</span>
+        Dashboard
+    </div>
+
+    <div class="nav-item active">
+        <span class="icon">✉</span>
+        Storan
+    </div>
+
+    <div class="nav-item">
+        <span class="icon">⟳</span>
+        Riwayat
+    </div>
+
+    <div class="nav-item">
+        <span class="icon">◫</span>
+        Withdraw
+    </div>
+</div>
+
+</body>
+</html>
